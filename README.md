@@ -1,5 +1,5 @@
 <div align= "center">
-    <img src="https://capsule-render.vercel.app/api?type=waving&color=timeAuto&height=260&section=header&text=Hello%20world!%20I'm%20Minseo👋&fontSize=56&fontAlignY=36&animation=twinkling&desc=Vision%20AI%20·%20Deep%20Learning%20Engineer&descSize=20&descAlignY=56" />
+    <img src="https://capsule-render.vercel.app/api?type=waving&color=timeAuto&height=260&section=header&text=🎄%20Hello%20world!%20I'm%20Minseo%20🎅&fontSize=56&fontAlignY=36&animation=fadeIn&desc=❄️%20Vision%20AI%20·%20Deep%20Learning%20Engineer%20❄️&descSize=20&descAlignY=56" />
     </div>
     <div style="text-align: left;"> 
     <h2 style="border-bottom: 1px solid #d8dee4; color: #282d33;"> Introduce </h2>  
